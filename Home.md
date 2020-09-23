@@ -1,1 +1,1 @@
-https://github.com/yanyun888/Wi-Fi_Study_Public
+https://github.com/yanyun888/Wi-Fi_Study_Public/blob/master/Books/%E7%BB%BC%E5%90%88%E7%B1%BB/CWNE-CWNA_Books_v1.pdf
